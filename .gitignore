@@ -1,0 +1,20 @@
+# Local/cloud credentials and private evidence
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tfvars
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+crash.log
+.aws/
+raw-evidence/
+private/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
