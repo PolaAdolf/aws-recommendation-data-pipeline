@@ -1,0 +1,2 @@
+{"recommended_items":[{"id":"ITEM_A","score":0.85}],"similar_items":{"product_code":"ITEM_B","similar_items":[{"id":"ITEM_C","score":0.74}]}}
+{"recommended_items":[{"id":"ITEM_D","score":0.91}],"similar_items":{"product_code":"ITEM_E","similar_items":[{"id":"ITEM_F","score":0.81}]}}
